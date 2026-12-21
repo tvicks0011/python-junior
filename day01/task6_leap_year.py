@@ -2,6 +2,6 @@
 leapyear = int(input("Назови любой год:"))
 
 if (leapyear % 4 == 0 and leapyear % 100 != 0) or leapyear % 400 == 0:
-    print("Високосный год")
+    print("Високостный год")
 else:
-    print("Не високосный")
+    print("Не високостный")
